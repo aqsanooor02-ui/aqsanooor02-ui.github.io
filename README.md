@@ -1,17 +1,15 @@
-# My site
+# My Website
 
-This is my website. I made it in Dev Weekends Level 0.
+Hello! My name is Aqsa, and I am from Pakistan.
 
-You can replace everything in this file with your own words. Tell people who you are and what your site is about.
+This is my personal website. I created it while learning HTML, CSS, and web development through Dev Weekends.
 
-## What is in this folder
+## My Pages
 
-- `index.html` is my About page. It is the home page.
-- `projects.html` is my Projects page.
-- `styles.css` holds the colours, fonts and layout for every page.
-- `images` holds my pictures.
-- `.github` holds the course's checks. Please do not change it. The course needs it exactly as it is.
+- About: Learn a little about me.
+- Projects: See what I have created.
+- Hobbies: Read about things I enjoy.
 
-## My live site
+## Live Website
 
-Add your address here when your site is live. It looks like `https://your-username.github.io/`.
+https://aqsanooor02-ui.github.io/
