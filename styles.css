@@ -1,0 +1,64 @@
+/* Body */
+body {
+    background-color: ivory;
+    font-family: Verdana, sans-serif;
+}
+
+/* Heading */
+h1 {
+    color: navy;
+    font-size: 36px;
+}
+
+/* Header */
+header {
+    background-color: lightblue;
+    padding: 16px;
+    border: 2px solid navy;
+    margin: 16px;
+}
+
+/* Main */
+main {
+    padding: 16px;
+    border: 2px solid navy;
+    margin: 16px;
+    box-sizing: border-box;
+    max-width: 700px;
+}
+
+/* Footer */
+footer {
+    padding: 16px;
+    border: 2px solid navy;
+    margin: 16px;
+}
+
+/* Paragraphs */
+p {
+    color: navy;
+    font-size: 18px;
+}
+
+/* Intro paragraph */
+.intro {
+    color: darkgreen;
+}
+
+/* Lists */
+li {
+    font-size: 18px;
+}
+
+/* Menu */
+.menu {
+    list-style: none;
+    display: flex;
+    gap: 16px;
+    flex-wrap: wrap;
+    padding: 0;
+}
+/* Make images fit the page */
+img {
+  max-width: 100%;
+}
