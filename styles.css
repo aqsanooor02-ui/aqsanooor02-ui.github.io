@@ -32,6 +32,7 @@ footer {
     padding: 16px;
     border: 2px solid navy;
     margin: 16px;
+    background-color: lightblue;
 }
 
 /* Paragraphs */
@@ -51,14 +52,21 @@ li {
 }
 
 /* Menu */
-.menu {
-    list-style: none;
+nav {
     display: flex;
     gap: 16px;
     flex-wrap: wrap;
-    padding: 0;
+    padding: 8px 0;
 }
+
+/* Menu links */
+nav a {
+    color: navy;
+    font-weight: bold;
+}
+
 /* Make images fit the page */
 img {
-  max-width: 100%;
+    max-width: 100%;
+    height: auto;
 }
